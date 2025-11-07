@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plami's Bistro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+        }
+
+        #header-img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #333;
+            text-align: center;
+        }
+
+        article {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        article img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        h3 {
+            color: #333;
+            font-size: 24px;
+            margin-top: 10px;
+        }
+
+        p {
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        form {
+            display: grid;
+            gap: 10px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        label {
+            font-size: 16px;
+            color: #333;
+        }
+
+        input[type="number"],
+        input[type="radio"],
+        input[type="checkbox"],
+        textarea {
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        input[type="submit"] {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img id="header-img" src="https://cdn.pixabay.com/photo/2022/04/04/12/29/garden-7111101_1280.jpg" alt="Restaurant Header Image">
+        <h1>Plami's Bistro</h1>
+    </header>
+
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#order-form">Place Your Order</a>
+    </nav>
+
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2022/07/15/18/12/cheese-burger-7323672_1280.jpg" alt="Deluxe Burger">
+                <h3>Deluxe Burger</h3>
+                <p>The ultimate burger with a juicy beef patty, fresh lettuce, tomato, and our special sauce. <em>$12.99</em></p>
+            </article>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2019/11/09/06/54/pasta-4612968_1280.jpg" alt="Spaghetti Carbonara">
+                <h3>Spaghetti Carbonara</h3>
+                <p>A creamy, rich pasta dish with eggs, pancetta, and a hint of parmesan. <em>$14.99</em></p>
+            </article>
+
+            <article>
+                <img src="https://cdn.pixabay.com/photo/2023/11/22/08/22/pizza-8404974_1280.jpg" alt="Pizza Margherita">
+                <h3>Margherita Pizza</h3>
+                <p>A classic pizza with fresh mozzarella, tomatoes, and basil. <em>$10.99</em></p>
+            </article>
+        </section>
+
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form action="#" method="POST">
+                <label for="burger-qty">Deluxe Burger Quantity:</label>
+                <input type="number" id="burger-qty" name="burger-qty" min="0" value="0">
+
+                <label for="pasta-qty">Spaghetti Carbonara Quantity:</label>
+                <input type="number" id="pasta-qty" name="pasta-qty" min="0" value="0">
+
+                <label for="pizza-qty">Pizza Margherita Quantity:</label>
+                <input type="number" id="pizza-qty" name="pizza-qty" min="0" value="0">
+
+                <label for="sides">Select Sides:</label>
+                <input type="checkbox" id="fries" name="sides" value="Fries">
+                <label for="fries">Fries</label>
+                <input type="checkbox" id="salad" name="sides" value="Salad">
+                <label for="salad">Salad</label>
+
+                <label for="extras">Add-Ons:</label>
+                <input type="radio" id="cheese" name="extras" value="Extra Cheese">
+                <label for="cheese">Extra Cheese</label>
+                <input type="radio" id="bacon" name="extras" value="Bacon">
+                <label for="bacon">Bacon</label>
+
+                <label for="special-requests">Special Requests:</label>
+                <textarea id="special-requests" name="special-requests" placeholder="Let us know if you have any special requests!"></textarea>
+
+                <input type="submit" value="Go To Checkout">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with love by plamenailieva9251</p>
+    </footer>
+
+</body>
+
+</html>
